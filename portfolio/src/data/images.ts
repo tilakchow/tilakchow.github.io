@@ -1,6 +1,6 @@
 export const userImages = {
   profile: {
-    avatar: '/images/profile/avatar.png',
+    avatar: '/images/profile/avatar.png?v=2',
     qrCode: 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https%3A%2F%2Fx.com%2Ftilakchow_',
   },
   projects: {

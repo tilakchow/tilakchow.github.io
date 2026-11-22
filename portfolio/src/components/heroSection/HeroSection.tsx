@@ -42,7 +42,7 @@ export const HeroSection: React.FC = () => {
     setShowQr((prev) => !prev);
   };
 
-  const avatarUrl = '/images/profile/avatar.png';
+  const avatarUrl = '/images/profile/avatar.png?v=2';
   // Generates clean X (Twitter) profile QR code (black QR dots on crisp white rounded card)
   const qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fx.com%2Ftilakchow_&color=000000&bgcolor=ffffff';
 

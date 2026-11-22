@@ -18,6 +18,16 @@ export interface ProjectData {
 
 export const featuredProjects: ProjectData[] = [
   {
+    name: 'Refund Agent – Agentic Evals with DeepEval',
+    desc: 'Autonomous tool-calling refund agent (Gemini 3.5 Flash Lite, LangChain, InMemorySaver checkpointer) orchestrating purchase history, 30-day refund eligibility verification, and automated ticket issuance. Rigorously evaluated with DeepEval across 7 trace-level and single-turn metrics, boosting pass rate from 57% to 100%.',
+    tech: ['Python', 'LangChain', 'Gemini API', 'DeepEval', 'Agentic Workflows', 'Tool Calling'],
+    github: 'https://github.com/tilakchow/RefundAgent',
+    banner: '/images/projects/refund_agent_flow.jpg',
+    stats: 'DeepEval (100% Pass)',
+    bannerFit: 'contain',
+    bannerBg: '#090d16',
+  },
+  {
     name: 'Agentic Customer Support RAG',
     desc: 'Autonomous, self-correcting RAG customer support system built with LangGraph multi-agent loops, Pinecone hybrid retrieval, automated LLM evidence grading, Tavily web search fallback, and real-time streaming citations.',
     tech: ['Python', 'FastAPI', 'LangGraph', 'LangChain', 'Pinecone', 'Groq', 'Tavily', 'Docker'],
@@ -25,16 +35,6 @@ export const featuredProjects: ProjectData[] = [
     banner: '/images/projects/agentic_rag_flow.jpg',
     stats: 'Self-Correcting RAG',
     live: 'https://frontend-tilak-team.vercel.app',
-    bannerFit: 'contain',
-    bannerBg: '#090d16',
-  },
-  {
-    name: 'Refund Agent – Agentic Evals with DeepEval',
-    desc: 'Autonomous tool-calling refund agent (Gemini 3.5 Flash Lite, LangChain, InMemorySaver checkpointer) orchestrating purchase history, 30-day refund eligibility verification, and automated ticket issuance. Rigorously evaluated with DeepEval across 7 trace-level and single-turn metrics, boosting pass rate from 57% to 100%.',
-    tech: ['Python', 'LangChain', 'Gemini API', 'DeepEval', 'Agentic Workflows', 'Tool Calling'],
-    github: 'https://github.com/tilakchow/RefundAgent',
-    banner: '/images/projects/refund_agent_flow.jpg',
-    stats: 'DeepEval (100% Pass)',
     bannerFit: 'contain',
     bannerBg: '#090d16',
   },
