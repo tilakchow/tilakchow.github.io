@@ -1,9 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Tooltip } from '../common/Common';
-import { FaHeart } from 'react-icons/fa';
+import { FaHeart, FaLinkedin, FaGithub } from 'react-icons/fa';
 import { LuMapPin } from 'react-icons/lu';
-import { FaXTwitter } from 'react-icons/fa6';
-import { FaLinkedin } from 'react-icons/fa';
 import { socialLinks } from '../../data/socialLinks';
 
 // Time clock component
@@ -36,59 +34,37 @@ const ISTClock: React.FC = () => {
 };
 
 export const HeroSection: React.FC = () => {
-  const [showQr, setShowQr] = useState(false);
-
-  const toggleQr = () => {
-    setShowQr((prev) => !prev);
-  };
-
   const avatarUrl = '/images/profile/avatar.png?v=2';
-  // Generates clean X (Twitter) profile QR code (black QR dots on crisp white rounded card)
-  const qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fx.com%2Ftilakchow_&color=000000&bgcolor=ffffff';
 
   return (
     <div className="hero-section-banner-outer">
       <div className="hero-section-profile">
-        {/* Avatar Wrapper with QR code toggle & clean borderless presentation */}
+        {/* Avatar Wrapper */}
         <div className="hero-section-avatar-wrapper">
           <div
             className="user-image hero-section-avatar"
-            onClick={toggleQr}
-            role="button"
-            tabIndex={0}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                toggleQr();
-              }
-            }}
-            aria-label={showQr ? 'Show Profile Photo' : 'Show Twitter QR Code'}
-            title={showQr ? 'Click to show Profile Photo' : 'Click to show Twitter QR Code'}
             style={{
               overflow: 'hidden',
               borderRadius: '16px',
-              backgroundColor: showQr ? '#ffffff' : '#141719',
-              padding: showQr ? '10px' : '0px',
+              backgroundColor: '#141719',
+              padding: '0px',
               boxSizing: 'border-box',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               position: 'relative',
-              cursor: 'pointer',
               userSelect: 'none',
-              transition: 'transform 0.2s ease, box-shadow 0.2s ease',
             }}
           >
             <img
-              src={showQr ? qrUrl : avatarUrl}
-              alt={showQr ? 'Scan QR Code to visit X (Twitter) Profile' : 'Tilak Chowdary'}
+              src={avatarUrl}
+              alt="Tilak Chowdary"
               style={{
                 width: '100%',
                 height: '100%',
-                objectFit: showQr ? 'contain' : 'cover',
+                objectFit: 'cover',
                 display: 'block',
-                borderRadius: showQr ? '8px' : '12px',
-                transition: 'all 0.25s ease',
+                borderRadius: '12px',
                 pointerEvents: 'none',
               }}
             />
@@ -101,22 +77,12 @@ export const HeroSection: React.FC = () => {
             <div className="hero-section-profile-name-row">
               <h1 className="hero-name" style={{ fontSize: '1.6rem', fontWeight: 700, margin: 0 }}>
                 Tilak Chowdary{' '}
-                <Tooltip text="AI Engineer & Systems Architect" position="right">
+                <Tooltip text="Junior AI Engineer" position="right">
                   <span className="heart">
                     <FaHeart color="red" size={18} />
                   </span>
                 </Tooltip>
               </h1>
-            </div>
-
-            <div className="hero-section-profile-username">
-              <a
-                href="https://x.com/tilakchow_"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                @tilakchow_
-              </a>
             </div>
 
             <div className="hero-section-profile-status-row">
@@ -131,7 +97,7 @@ export const HeroSection: React.FC = () => {
                   alignItems: 'center',
                 }}
               >
-                AI Engineer
+                Junior AI Engineer
               </span>
             </div>
 
@@ -154,25 +120,24 @@ export const HeroSection: React.FC = () => {
               <li className="about-bio-item">
                 <span className="about-bio-marker" />
                 <span>
-                  Hi, I am an{' '}
-                  <span className="bio-highlight">AI Engineer</span> with around 1 year of hands-on experience building GenAI applications.
+                  Hi, I am a{' '}
+                  <span className="bio-highlight">Junior AI Engineer</span> in EdTech, shipping practical AI applications and building Python automation used by support teams.
                 </span>
               </li>
               <li className="about-bio-item">
                 <span className="about-bio-marker" />
                 <span>
-                  Experienced in developing{' '}
-                  <span className="bio-highlight">LLM-powered systems</span>,{' '}
-                  <span className="bio-highlight">retrieval architectures</span>, and{' '}
-                  <span className="bio-highlight">agentic workflows</span> using LangChain & LangGraph.
+                  Experienced in evaluating{' '}
+                  <span className="bio-highlight">multilingual ERP RAG assistants</span>, building{' '}
+                  <span className="bio-highlight">tool-calling agents</span>, and orchestrating workflows with LangChain & LangGraph.
                 </span>
               </li>
               <li className="about-bio-item">
                 <span className="about-bio-marker" />
                 <span>
-                  Focused on building{' '}
-                  <span className="bio-highlight">autonomous AI agents</span>,{' '}
-                  <span className="bio-highlight">hybrid RAG pipelines</span>, and fine-tuned LLM workflows with vector databases & evaluation frameworks.
+                  Focused on{' '}
+                  <span className="bio-highlight">agentic evaluations</span> (DeepEval),{' '}
+                  <span className="bio-highlight">hybrid retrieval & reranking</span>, and production-style guardrailed RAG systems.
                 </span>
               </li>
             </ul>
@@ -180,20 +145,20 @@ export const HeroSection: React.FC = () => {
 
           <div className="hero-divider" />
 
-          {/* Social Cards (Twitter, LinkedIn, Email & Resume Links) */}
+          {/* Social Cards (GitHub & LinkedIn) */}
           <div className="community-links">
             <a
-              href="https://x.com/tilakchow_"
+              href="https://github.com/tilakchow"
               target="_blank"
               rel="noopener noreferrer"
               className="twitter-card"
             >
               <div className="twitter-card-left">
-                <FaXTwitter className="twitter-icon" />
+                <FaGithub className="twitter-icon" />
               </div>
               <div className="twitter-card-middle">
                 <span className="twitter-name">Tilak Chowdary</span>
-                <span className="twitter-handle">@tilakchow_</span>
+                <span className="twitter-handle">github.com/tilakchow</span>
               </div>
               <div className="twitter-card-right">
                 <span className="twitter-follow-btn">Follow</span>
@@ -212,7 +177,7 @@ export const HeroSection: React.FC = () => {
               <div className="discord-invite-middle">
                 <span className="discord-server-name">Tilak Chowdary</span>
                 <span className="discord-server-stats">
-                  <span>AI Engineer</span>
+                  <span>Junior AI Engineer</span>
                 </span>
               </div>
               <div className="discord-invite-right">

@@ -132,32 +132,31 @@ export const Experience: React.FC = () => {
           {/* Experience 1: EduSync Solutions */}
           <ExpCard
             company="EduSync Solutions"
-            role="AI Engineer"
+            role="Junior AI Engineer · Joined as Support Executive"
             dates="Jan 2026 - Present"
             status="present"
             logoUrl="/images/companies/edusync.jpg"
             links={[{ url: 'https://edusync.in' }]}
             description={[
-              'Working on AI-integrated modules of a SaaS school/college ERP with 8+ modules (fees, fines, concessions, timetables, homework, notices, events) used by 100+ institutions.',
-              'Validated and stress-tested the in-app RAG assistant and LLM workflows using a 64-query test set across 4 language modes (English, Telugu, Hindi, Tenglish), covering ambiguous and out-of-scope queries.',
-              'Reported LLM failure cases (wrong navigation, hallucinated answers, missing knowledge) to developers, supporting prompt and knowledge-base improvements.',
-              'Worked with the support team to convert common client issues from calls into test scenarios for AI features.',
+              'Converted recurring client issues into 64 test scenarios for an internal ERP RAG assistant. Tested English, Telugu, Hindi and Telugu-English prompts for route correctness, complete navigation steps and ambiguous or out-of-scope requests.',
+              'Built a Python and Streamlit fee-workbook automation tool that cleans branch files of roughly 3,000 rows, validates totals and produces the required upload format. For a file covering 500 students, estimated preparation time fell from 3 hours to 5 minutes.',
+              'Tested the mobile app across iOS and Android devices, covering login, fee payment, attendance and notification workflows. Logged defects with reproduction steps and verified fixes before each release.',
+              'Redesigned the existing mobile app, implemented the new interface in React Native and tested mobile workflows before release.',
             ]}
             isExpanded={expandedId === 1}
             onToggle={() => setExpandedId(expandedId === 1 ? null : 1)}
           />
 
-          {/* Experience 2: AiROBOSOFT Products and Services LLP */}
+          {/* Experience 2: AiROBOSOFT */}
           <ExpCard
-            company="AiROBOSOFT Products & Services"
+            company="AiROBOSOFT"
             role="AI & ML Intern"
             dates="Feb 2025 - May 2025"
             status="past"
             logoUrl="/images/companies/airobosoft.jpg"
             links={[{ url: 'https://airobosoft.com' }]}
             description={[
-              'Built a Python-based conversational chatbot using NLP preprocessing techniques for real-time user interactions.',
-              'Designed chatbot dialogue flows and response handling logic, managing structured JSON-based inputs and outputs for conversational state.',
+              'Built a Python chatbot with NLP preprocessing and dialogue flows that used structured JSON inputs and outputs to track conversation state.',
             ]}
             isExpanded={expandedId === 2}
             onToggle={() => setExpandedId(expandedId === 2 ? null : 2)}

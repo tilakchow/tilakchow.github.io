@@ -1,6 +1,5 @@
 import { ReactNode } from 'react';
 import { FaGithub, FaLinkedin, FaEnvelope, FaFilePdf } from 'react-icons/fa';
-import { FaXTwitter } from 'react-icons/fa6';
 
 export interface SocialLink {
   name: string;
@@ -23,14 +22,8 @@ export const socialLinks: SocialLink[] = [
     color: '#0a66c2',
   },
   {
-    name: 'X (Twitter)',
-    url: 'https://x.com/tilakchow_',
-    icon: <FaXTwitter />,
-    color: '#1da1f2',
-  },
-  {
     name: 'Resume',
-    url: '/resume.pdf',
+    url: '/resume.pdf?v=5',
     icon: <FaFilePdf />,
     color: '#f59e0b',
   },

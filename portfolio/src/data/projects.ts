@@ -19,7 +19,7 @@ export interface ProjectData {
 export const featuredProjects: ProjectData[] = [
   {
     name: 'Refund Agent – Agentic Evals with DeepEval',
-    desc: 'Autonomous tool-calling refund agent (Gemini 3.5 Flash Lite, LangChain, InMemorySaver checkpointer) orchestrating purchase history, 30-day refund eligibility verification, and automated ticket issuance. Rigorously evaluated with DeepEval across 7 trace-level and single-turn metrics, boosting pass rate from 57% to 100%.',
+    desc: 'LangChain tool-calling refund agent (Gemini 3.5 Flash Lite, InMemorySaver checkpointer) with 3 tools for purchase-history lookup, 30-day eligibility verification, and simulated ticket issuance. Evaluated with a DeepEval harness (7 golden scenarios, 7 metrics) lifting pass rate from 57% (4/7) to 100% (7/7), restoring Task Completion (0.00 to 0.80) and raising Step Efficiency (0.50 to 1.00).',
     tech: ['Python', 'LangChain', 'Gemini API', 'DeepEval', 'Agentic Workflows', 'Tool Calling'],
     github: 'https://github.com/tilakchow/RefundAgent',
     banner: '/images/projects/refund_agent_flow.jpg',
@@ -29,11 +29,11 @@ export const featuredProjects: ProjectData[] = [
   },
   {
     name: 'Agentic Customer Support RAG',
-    desc: 'Autonomous, self-correcting RAG customer support system built with LangGraph multi-agent loops, Pinecone hybrid retrieval, automated LLM evidence grading, Tavily web search fallback, and real-time streaming citations.',
-    tech: ['Python', 'FastAPI', 'LangGraph', 'LangChain', 'Pinecone', 'Groq', 'Tavily', 'Docker'],
+    desc: 'Self-correcting LangGraph support agent with FastAPI and Pinecone performing scope gating, retrieval, evidence grading, source-backed citations, and order/ticket tool calls. BGE cross-encoder reranking (top-20 to top-4) reached 0.951 Recall@4, 0.878 Precision@4, and 0.937 MRR, with JWT tenant isolation, PII/injection guardrails, and 254 passing tests.',
+    tech: ['Python', 'LangGraph', 'FastAPI', 'Pinecone', 'Streamlit', 'BGE Reranker', 'Docker'],
     github: 'https://github.com/tilakchow/agentic-customer-support-rag',
     banner: '/images/projects/agentic_rag_flow.jpg',
-    stats: 'Self-Correcting RAG',
+    stats: '0.951 Recall@4',
     live: 'https://frontend-tilak-team.vercel.app',
     bannerFit: 'contain',
     bannerBg: '#090d16',
@@ -59,15 +59,6 @@ export const featuredProjects: ProjectData[] = [
   },
 ];
 
-export const additionalProjects: ProjectData[] = [
-  {
-    name: 'IoT-Based Driver Alertness System',
-    desc: 'Published and presented at the ICISAS 2025 Conference in Dubai. Real-time vision-based fatigue detection system monitoring ocular closure and head pose to trigger automated safety alerts.',
-    tech: ['Python', 'OpenCV', 'Deep Learning', 'IoT', 'Embedded Systems'],
-    github: 'https://github.com/tilakchow',
-    banner: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80',
-    stats: 'ICISAS 2025 Dubai',
-  },
-];
+export const additionalProjects: ProjectData[] = [];
 
 export const allProjects: ProjectData[] = [...featuredProjects, ...additionalProjects];

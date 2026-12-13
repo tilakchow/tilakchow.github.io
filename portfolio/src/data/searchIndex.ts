@@ -32,7 +32,7 @@ export const navigationItems: SearchItem[] = [
     title: 'AI Engineer Resume',
     description: 'View or download official PDF resume for Tilak Chowdary',
     category: 'navigation',
-    url: '/resume.pdf',
+    url: '/resume.pdf?v=5',
     external: true,
     tags: ['cv', 'resume', 'pdf', 'experience', 'credentials'],
   },
