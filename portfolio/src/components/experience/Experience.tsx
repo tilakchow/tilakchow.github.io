@@ -140,8 +140,10 @@ export const Experience: React.FC = () => {
             description={[
               'Converted recurring client issues into 64 test scenarios for an internal ERP RAG assistant. Tested English, Telugu, Hindi and Telugu-English prompts for route correctness, complete navigation steps and ambiguous or out-of-scope requests.',
               'Built a Python and Streamlit fee-workbook automation tool that cleans branch files of roughly 3,000 rows, validates totals and produces the required upload format. For a file covering 500 students, estimated preparation time fell from 3 hours to 5 minutes.',
+              'Used AI tools to create marketing videos for EduSync.',
               'Tested the mobile app across iOS and Android devices, covering login, fee payment, attendance and notification workflows. Logged defects with reproduction steps and verified fixes before each release.',
               'Redesigned the existing mobile app, implemented the new interface in React Native and tested mobile workflows before release.',
+              'Implemented UI/UX updates across EduSync websites.',
             ]}
             isExpanded={expandedId === 1}
             onToggle={() => setExpandedId(expandedId === 1 ? null : 1)}

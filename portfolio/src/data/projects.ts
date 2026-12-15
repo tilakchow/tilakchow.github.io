@@ -47,15 +47,13 @@ export const featuredProjects: ProjectData[] = [
     stats: 'Hybrid Search',
   },
   {
-    name: 'ChimtuDrop',
-    desc: 'High-performance privacy-first mobile media downloader built with React Native (Expo) and FastAPI. Uses an isolated yt-dlp/FFmpeg extraction pipeline with SSRF protection, resolution selection, and local gallery storage without ads or trackers.',
-    tech: ['React Native', 'Expo', 'TypeScript', 'Python', 'FastAPI', 'yt-dlp', 'FFmpeg', 'Docker'],
-    github: 'https://github.com/tilakchow/ChimtuDrop',
-    banner: '/images/projects/chimtudrop.png',
-    stats: 'React Native + FastAPI',
-    live: 'https://github.com/tilakchow/ChimtuDrop',
+    name: 'ExcelBOT – ERP Fee Upload Automation',
+    desc: 'Built a Streamlit app for school ERP support teams to prepare fee spreadsheets for upload. It unmerges cells, fills missing admission numbers within each student’s records, standardizes dates, and checks that fee totals match the original workbook. Files stay in memory throughout processing.',
+    tech: ['Python', 'Streamlit', 'openpyxl', 'pandas', 'pytest'],
+    github: 'https://github.com/tilakchow/SupportExcelBOT',
+    banner: '/images/projects/excelbot.svg',
     bannerFit: 'contain',
-    bannerBg: '#f8f9fe',
+    bannerBg: '#090d16',
   },
 ];
 
