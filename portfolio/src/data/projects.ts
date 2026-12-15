@@ -23,8 +23,8 @@ export const featuredProjects: ProjectData[] = [
     tech: ['Python', 'LangChain', 'Gemini API', 'DeepEval', 'Agentic Workflows', 'Tool Calling'],
     github: 'https://github.com/tilakchow/RefundAgent',
     banner: '/images/projects/refund-agent.webp',
-    stats: 'DeepEval (100% Pass)',
-    bannerFit: 'contain',
+    stats: 'DeepEval · 7/7',
+    bannerFit: 'cover',
     bannerBg: '#eaeaea',
   },
   {
@@ -35,7 +35,7 @@ export const featuredProjects: ProjectData[] = [
     banner: '/images/projects/support-agent.webp',
     stats: '0.951 Recall@4',
     live: 'https://frontend-tilak-team.vercel.app',
-    bannerFit: 'contain',
+    bannerFit: 'cover',
     bannerBg: '#eaeaea',
   },
   {
@@ -45,7 +45,7 @@ export const featuredProjects: ProjectData[] = [
     github: 'https://github.com/tilakchow/rag-chatbot-fastapi',
     banner: '/images/projects/document-search.webp',
     stats: 'Hybrid Search',
-    bannerFit: 'contain',
+    bannerFit: 'cover',
     bannerBg: '#eaeaea',
   },
   {
@@ -54,7 +54,7 @@ export const featuredProjects: ProjectData[] = [
     tech: ['Python', 'Streamlit', 'openpyxl', 'pandas', 'pytest'],
     github: 'https://github.com/tilakchow/SupportExcelBOT',
     banner: '/images/projects/excel-fees.webp',
-    bannerFit: 'contain',
+    bannerFit: 'cover',
     bannerBg: '#eaeaea',
   },
 ];
