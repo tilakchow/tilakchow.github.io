@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "postbuild": "node build-share.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },
