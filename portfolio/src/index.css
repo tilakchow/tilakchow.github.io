@@ -21,7 +21,6 @@
 .project-card .banner img {
   position: absolute;
   inset: 0;
-  filter: grayscale(0.12);
 }
 @media (min-width: 701px) {
   .project-card .banner {
